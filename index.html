@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>نظام حسابي المحاسبي (7esabi) — 2N Technology Systems</title>
-  <meta name="description" content="نظام حسابي المحاسبي (7esabi) — أحد التطبيقات والبرامج التابعة لـ 2N Technology Systems: منظومة محاسبية ومخزنية متكاملة بالقيد المزدوج تعمل على Windows والشبكة المحلية LAN دون إنترنت، مع حماية HMAC-SHA256 ونسخ احتياطية تلقائية متوافقة مع إكسيل وأكسس." />
+  <meta name="description" content="نظام حسابي المحاسبي (7esabi) — أحد التطبيقات والبرامج التابعة لـ 2N Technology Systems: منظومة محاسبية ومخزنية متكاملة بالقيد المزدوج تعمل على Windows والشبكة المحلية LAN دون إنترنت، مع إدارة الفترات المغلقة والفترات الخاصة (0 و13)، وحماية HMAC-SHA256، ونسخ احتياطية متوافقة مع إكسيل وأكسس (31 جدولاً و40 نموذجاً و21 تقريراً)." />
   <meta property="og:title" content="نظام حسابي المحاسبي (7esabi) — 2N Technology Systems" />
-  <meta property="og:description" content="محاسبة دقيقة بقيد مزدوج تعمل محلياً على أجهزتك بلا انقطاع — مع إمكانية تلقائية لحفظ نسخ احتياطية متوافقة مع إكسيل وأكسس لضمان دائم بعدم فقدان بياناتك." />
+  <meta property="og:description" content="محاسبة دقيقة بقيد مزدوج تعمل محلياً على أجهزتك بلا انقطاع — مع إدارة الفترات المغلقة والفترات الخاصة (0 و13) وصلاحيات إدارية دقيقة ونسخ احتياطية متوافقة مع إكسيل وأكسس." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -515,6 +515,42 @@
     .bento-span-7 { grid-column: span 7; }
     .bento-span-5 { grid-column: span 5; }
     .bento-span-6 { grid-column: span 6; }
+    .bento-span-12 { grid-column: span 12; }
+
+    .bento-card-featured {
+      background: linear-gradient(135deg, #FFFFFF 0%, #F0F7F9 100%);
+      border-color: rgba(15, 76, 92, 0.28);
+      border-top: 3px solid var(--accent);
+    }
+
+    .bento-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .bento-sub-item {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 16px;
+    }
+
+    .bento-sub-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+    }
+
+    .bento-sub-item p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
 
     .bento-index {
       font-family: var(--font-mono);
@@ -1036,10 +1072,12 @@
 
       .bento-span-7,
       .bento-span-5,
-      .bento-span-6 {
+      .bento-span-6,
+      .bento-span-12 {
         grid-column: span 12;
       }
 
+      .bento-featured-grid,
       .steps-grid {
         grid-template-columns: 1fr;
       }
@@ -1135,14 +1173,14 @@
         <div class="hero-grid">
           <div class="hero-copy">
             <div class="kicker">
-              <div>نظام حسابي المحاسبي (7esabi v1.0.12)</div>
+              <div>نظام حسابي المحاسبي (7esabi v1.0.14)</div>
               <div style="color: var(--ink-secondary); font-weight: 500; margin-top: 2px;">
                 هو أحد التطبيقات والبرامج التابعة لـ <strong style="color: var(--ink-primary);">2N Technology Systems</strong>
               </div>
             </div>
             <h1 class="hero-title">محاسبة دقيقة بقيد مزدوج، تعمل على أجهزتك بلا انقطاع</h1>
             <p class="hero-desc">
-              منظومة محاسبية ومخزنية متكاملة للمنشآت التجارية والخدمية ومكاتب المراجعة — تعمل محلياً على نظام Windows والشبكة الداخلية LAN مع ملكية كاملة لملفات دفاترك، وتحديثات تلقائية، مع إمكانية تلقائية لعمل حفظ نسخ احتياطية متوافقة مع إكسيل وأكسس لضمان دائم بعدم فقدان بياناتك.
+              منظومة محاسبية ومخزنية متكاملة للمنشآت التجارية والخدمية ومكاتب المراجعة — تعمل محلياً على نظام Windows والشبكة الداخلية LAN مع ملكية كاملة لملفات دفاترك، وإدارة احترافية للفترات المغلقة والفترات الخاصة (الفترة 0 والفترة 13)، وتحديثات تلقائية، مع نسخ احتياطية متوافقة مع إكسيل وأكسس لضمان دائم بعدم فقدان بياناتك.
             </p>
             <div class="hero-actions">
               <a href="#contact" class="btn-primary">اطلب النسخة التجريبية</a>
@@ -1164,7 +1202,7 @@
               <span style="font-size: 0.9rem; color: #CBD5E1;">تشغيل محلي على Windows والشبكة الداخلية LAN</span>
             </div>
             <div class="hero-visual-scrim">
-              <div class="hero-scrim-label">ضبط محاسبي آلي للقيد المزدوج وميزان المراجعة</div>
+              <div class="hero-scrim-label">ضبط محاسبي آلي للقيد المزدوج وميزان المراجعة والفترات (0 و 13)</div>
               <div class="hero-scrim-ledger">
                 <span>إجمالي المدين <strong>1,240,500.00</strong></span>
                 <span aria-hidden="true">·</span>
@@ -1183,16 +1221,16 @@
             <div class="proof-label">اختبار محاكاة محاسبية وفنية ناجحة بفارق توازن 0.00</div>
           </div>
           <div class="proof-item">
-            <div class="proof-value">100%</div>
-            <div class="proof-label">حفظ محلي لبياناتك على جهازك أو سيرفر المنشأة الداخلي LAN</div>
+            <div class="proof-value">P0 · P13</div>
+            <div class="proof-label">إدارة الفترات المغلقة والفترات الخاصة (0 افتتاحي · 13 تسويات وإقفال مرن)</div>
           </div>
           <div class="proof-item">
             <div class="proof-value">Excel · Access</div>
-            <div class="proof-label">نسخ احتياطية تلقائية متوافقة مع إكسيل وأكسس لضمان عدم فقدان بياناتك</div>
+            <div class="proof-label">نسخ احتياطية وتكامل كامل: 31 جدولاً علائقياً و40 نموذجاً و21 تقريراً جاهزاً</div>
           </div>
           <div class="proof-item">
             <div class="proof-value">HMAC-256</div>
-            <div class="proof-label">توقيع تشفيري لكشف أي تعديل خارجي على ملفات الدفاتر</div>
+            <div class="proof-label">توقيع تشفيري لكشف أي تعديل خارجي مع صلاحيات إدارية دقيقة</div>
           </div>
         </div>
       </div>
@@ -1210,6 +1248,31 @@
         </div>
 
         <div class="bento-grid">
+          <article class="bento-card bento-span-12 bento-card-featured">
+            <div>
+              <div class="bento-index">جديد الإصدار v1.0.14 · حوكمة الفترات والإقفال المحاسبي</div>
+              <h3 class="bento-title">إدارة الفترات المغلقة والفترات الخاصة (الفترة 0 والفترة 13) بصلاحيات إدارية مستقلة</h3>
+              <p class="bento-text">
+                منظومة رقابية ومحاسبية متكاملة تمنح مكاتب المراجعة والإدارات المالية تحكماً دقيقاً في قفل الفترات المحاسبية وفصل الأرصدة الافتتاحية والتسويات الجردية والإقفال السنوي المرن مع عرض ثلاثي للقوائم المالية.
+              </p>
+              <div class="bento-featured-grid">
+                <div class="bento-sub-item">
+                  <strong>قفل الفترات المغلقة وسجل التدقيق</strong>
+                  <p>إغلاق مرن للأشهر أو الأرباع أو أي نطاق تاريخ مخصص مع منع التعديل أو الحذف تلقائياً وتوثيق كامل في سجل تدقيق الفترات المغلقة.</p>
+                </div>
+                <div class="bento-sub-item">
+                  <strong>الفترة 0 والفترة 13 والإقفال المرن</strong>
+                  <p>قيود الفترة 0 للأرصدة الافتتاحية المتوازنة دون تضخيم حركات العام، والفترة 13 للتسويات الجردية والإقفال الآلي على أي حساب فرعي ورقي بدءاً من تصنيف (32 — الأرباح والخسائر).</p>
+                </div>
+                <div class="bento-sub-item">
+                  <strong>نطاق تقارير ثلاثي وصلاحيات مستقلة</strong>
+                  <p>استخراج الميزان والقوائم المالية بثلاثة مستويات (قبل الإقفال / شامل التسويات / بعد الإقفال) مع صلاحيات مستقلة من شاشة التحكم الإداري للويب وسطح المكتب وأكسس.</p>
+                </div>
+              </div>
+            </div>
+            <div class="bento-meta">قفل الفترات وسجل التدقيق · الفترة 0 (افتتاحي) · الفترة 13 (تسوية وإقفال على تصنيف 32) · صلاحيات RBAC مستقلة</div>
+          </article>
+
           <article class="bento-card bento-span-7">
             <div>
               <div class="bento-index">01. المحاسبة العامة</div>
@@ -1234,13 +1297,13 @@
 
           <article class="bento-card bento-span-5">
             <div>
-              <div class="bento-index">03. الحماية والتدقيق</div>
-              <h3 class="bento-title">بصمة كشف التلاعب وسجل رقابي كامل</h3>
+              <div class="bento-index">03. الحماية والتدقيق والصلاحيات</div>
+              <h3 class="bento-title">بصمة كشف التلاعب وصلاحيات إدارية دقيقة لكل مستخدم</h3>
               <p class="bento-text">
-                حماية تشفيرية للملفات عبر HMAC-SHA256، وسجل دائم للمحذوفات والتعديلات باسم المستخدم وتوقيته، مع نظام صلاحيات متعدد المستويات وإدارة جلسات الدخول النشطة ومنع التضارب.
+                حماية تشفيرية للملفات عبر HMAC-SHA256، وسجل دائم للمحذوفات والتعديلات وسجل تدقيق الفترات المغلقة، مع شاشة تحكم إداري تمنح صلاحيات مستقلة للقيود والتقارير والفترات المغلقة والفترات الخاصة (0 و13) وإدارة جلسات الدخول.
               </p>
             </div>
-            <div class="bento-meta">HMAC-SHA256 · سجل المحذوفات · صلاحيات المستخدمين</div>
+            <div class="bento-meta">HMAC-SHA256 · سجل المحذوفات والتدقيق · صلاحيات مستقلة للفترات المغلقة و(0 و13)</div>
           </article>
 
           <article class="bento-card bento-span-7">
@@ -1267,13 +1330,13 @@
 
           <article class="bento-card bento-span-6">
             <div>
-              <div class="bento-index">06. النسخ الاحتياطي والاستمرارية</div>
-              <h3 class="bento-title">حفظ تلقائي لنسخ احتياطية متوافقة مع إكسيل وأكسس</h3>
+              <div class="bento-index">06. النسخ الاحتياطي وتكامل إكسيل وأكسس</div>
+              <h3 class="bento-title">نسخ احتياطية تلقائية متوافقة مع إكسيل ومايكروسوفت أكسس</h3>
               <p class="bento-text">
-                إمكانية تلقائية لعمل وحفظ نسخ احتياطية منظمة لبيانات المنشأة بصيغ متوافقة مع إكسيل وأكسس (Excel &amp; Access)، لضمان دائم بعدم فقدان بياناتك وسهولة الأرشفة والرجوع إلى دفاترك في أي وقت.
+                تصدير وحفظ تلقائي لنسخ احتياطية علائقية منظمة في إكسيل (31 جدولاً علائقياً + ورقة الفهرس table_guide)، مع منظومة متكاملة لبناء قاعدة بيانات مايكروسوفت أكسس (31 جدولاً، 40 نموذجاً، و21 تقريراً جاهزاً للطباعة وPDF) شاملة الفترات المغلقة والفترة 0 والفترة 13.
               </p>
             </div>
-            <div class="bento-meta">حفظ احتياطي تلقائي · متوافق مع إكسيل وأكسس · ضمان دائم لعدم فقدان البيانات</div>
+            <div class="bento-meta">31 جدولاً علائقياً + table_guide · 40 نموذج أكسس · 21 تقريراً جاهزاً لـ PDF</div>
           </article>
         </div>
       </div>
@@ -1286,7 +1349,7 @@
         <div class="section-head">
           <div class="kicker">جولة مرئية · العرض التعريفي للنظام</div>
           <h2 class="section-title">شاهد آلية العمل داخل نظام حسابي في دقيقتين</h2>
-          <p class="section-lead">استعراض عملي لتسجيل القيود والفواتير واستخراج القوائم المالية الختامية وحفظ النسخ الاحتياطية التلقائية المتوافقة مع إكسيل وأكسس.</p>
+          <p class="section-lead">استعراض عملي لتسجيل القيود والفواتير وإدارة الفترات المغلقة والفترات الخاصة (0 و13) واستخراج القوائم المالية الختامية وحفظ النسخ الاحتياطية المتوافقة مع إكسيل وأكسس.</p>
         </div>
         <div class="video-frame">
           <iframe
@@ -1318,9 +1381,10 @@
 
         <div class="module-tabs" role="tablist" aria-label="وحدات نظام حسابي">
           <button type="button" class="module-tab-btn active" role="tab" aria-selected="true" data-tab="accounting">المحاسبة والقيود</button>
+          <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="periods">الفترات المغلقة و(0 و13)</button>
           <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="invoices">الفواتير والمخازن</button>
-          <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="reports">القوائم والتحليل</button>
-          <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="security">الأمان والتراخيص</button>
+          <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="reports">القوائم والتقارير</button>
+          <button type="button" class="module-tab-btn" role="tab" aria-selected="false" data-tab="security">الأمان والصلاحيات</button>
         </div>
 
         <div class="module-panel active" id="tab-accounting" role="tabpanel">
@@ -1342,6 +1406,30 @@
               <div class="spec-row"><span>فارق التوازن المسموح</span><strong class="mono-num">0.00</strong></div>
               <div class="spec-row"><span>إدارة العملات</span><strong>رئيسية + حتى عملتين إضافيتين</strong></div>
               <div class="spec-row"><span>اللغة</span><strong>العربية / الإنجليزية</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="module-panel" id="tab-periods" role="tabpanel">
+          <div>
+            <h3>إدارة الفترات المغلقة والفترات الخاصة (الفترة 0 والفترة 13)</h3>
+            <p>
+              فصل محاسبي احترافي بين الحركات التشغيلية الجارية وبين الأرصدة الافتتاحية وتسويات وإقفال نهاية العام، مع حماية الفترات المعتمدة من أي تعديل غير مصرح به.
+            </p>
+            <ul class="module-list">
+              <li><strong>قفل الفترات وسجل التدقيق:</strong> إغلاق مرن للأشهر أو الأرباع أو أي نطاق تاريخ مخصص مع توثيق كل إجراء ومحاولات القفل والفتح في سجل تدقيق مستقل.</li>
+              <li><strong>الفترة 0 (الأرصدة الافتتاحية):</strong> إدخال قيود أرصدة افتتاحية متوازنة تُوجّه مباشرة لرصيد أول المدة دون التأثير على مجاميع حركات العام الجاري.</li>
+              <li><strong>الفترة 13 (التسويات والإقفال المرن):</strong> تسجيل قيود التسويات الجردية وإقفال العام آلياً مع اختيار مرن لأي حساب فرعي ورقي بدءاً من تصنيف (32 — الأرباح والخسائر).</li>
+              <li><strong>صلاحيات إدارية مستقلة:</strong> تحكم منفصل في منح صلاحية «إدارة الفترات المغلقة» و«الفترات الخاصة (0 و13)» من شاشة التحكم الإداري للويب وسطح المكتب ومايكروسوفت أكسس.</li>
+            </ul>
+          </div>
+          <div class="module-spec-card">
+            <div class="spec-heading">مواصفات الفترات والإقفال</div>
+            <div class="spec-rows">
+              <div class="spec-row"><span>نطاقات القفل</span><strong>شهري · ربع سنوي · نطاق مخصص</strong></div>
+              <div class="spec-row"><span>الفترات الخاصة</span><strong>الفترة 0 (افتتاحي) · الفترة 13 (إقفال)</strong></div>
+              <div class="spec-row"><span>حساب ترحيل الإقفال</span><strong>أي حساب ورقي بدءاً من تصنيف 32</strong></div>
+              <div class="spec-row"><span>عرض التقارير المالية</span><strong>قبل الإقفال · بالتسويات · بعد الإقفال</strong></div>
             </div>
           </div>
         </div>
@@ -1371,36 +1459,36 @@
 
         <div class="module-panel" id="tab-reports" role="tabpanel">
           <div>
-            <h3>القوائم المالية الختامية والتقارير التحليلية</h3>
+            <h3>القوائم المالية الختامية والتقارير التحليلية وتكامل أكسس</h3>
             <p>
-              استخراج فوري للتقارير المحاسبية والمقارنات الدورية مع خيارات الطباعة المنسقة بمقاس A4 والتصدير إلى PDF وExcel المحمي.
+              استخراج فوري للتقارير المحاسبية بثلاثة نطاقات (قبل الإقفال / شامل التسويات / بعد الإقفال) مع طباعة A4 منسقة وتصدير إلى PDF وإكسيل وتكامل كامل مع مايكروسوفت أكسس.
             </p>
             <ul class="module-list">
-              <li><strong>القوائم الأساسية:</strong> ميزان المراجعة بالمجاميع والأرصدة، قائمة الدخل، وقائمة المركز المالي (الميزانية).</li>
-              <li><strong>كشوف الحسابات والتصنيفات:</strong> كشف حساب تفصيلي، كشف حسب التصنيف، وكشوف العملاء والمشروعات.</li>
-              <li><strong>البيان التحليلي والموازنات:</strong> تتبع نسب استهلاك الموازنات التقديرية ومقارنات الإيرادات والمصروفات.</li>
+              <li><strong>القوائم الأساسية بثلاثة نطاقات:</strong> ميزان المراجعة بالمجاميع والأرصدة، قائمة الدخل، والمركز المالي مع مراعاة قيود الفترة 0 والفترة 13 بدقة.</li>
+              <li><strong>كشوف الحسابات والتصنيفات:</strong> كشف حساب تفصيلي، كشف حسب التصنيف، وكشوف العملاء والمشروعات والبيان التحليلي والموازنات.</li>
+              <li><strong>تكامل كامل مع إكسيل وأكسس:</strong> نسخة احتياطية علائقية من 31 جدولاً + ورقة table_guide، مع 40 نموذجاً و21 تقريراً جاهزاً للطباعة وPDF داخل Microsoft Access.</li>
             </ul>
           </div>
           <div class="module-spec-card">
-            <div class="spec-heading">مخرجات التقارير</div>
+            <div class="spec-heading">مخرجات التقارير والأرشفة</div>
             <div class="spec-rows">
               <div class="spec-row"><span>صيغ التصدير</span><strong>PDF · Excel · طباعة A4</strong></div>
-              <div class="spec-row"><span>النسخ الاحتياطي التلقائي</span><strong>متوافق مع إكسيل وأكسس</strong></div>
+              <div class="spec-row"><span>قاعدة إكسيل وأكسس</span><strong>31 جدولاً · 40 نموذجاً · 21 تقريراً</strong></div>
+              <div class="spec-row"><span>نطاق القوائم المالية</span><strong>قبل الإقفال · بالتسويات · بعد الإقفال</strong></div>
               <div class="spec-row"><span>نتائج المحاكاة الشاملة</span><strong class="mono-num">49 / 49 ناجح</strong></div>
-              <div class="spec-row"><span>دقة الأرصدة</span><strong>أرقام مجدولة وتقريب مالي دقيق</strong></div>
             </div>
           </div>
         </div>
 
         <div class="module-panel" id="tab-security" role="tabpanel">
           <div>
-            <h3>الأمان المحلي وإدارة التراخيص والنسخة التجريبية</h3>
+            <h3>الأمان المحلي وصلاحيات التحكم الإداري والتراخيص</h3>
             <p>
-              صُمم النظام ليعمل بخصوصية كاملة دون رفع دفاترك المالية لأي خادم خارجي، مع نظام تراخيص منظم ونسخة تجريبية آمنة تتحول بسلاسة إلى النسخة الكاملة.
+              صُمم النظام ليعمل بخصوصية كاملة دون رفع دفاترك المالية لأي خادم خارجي، مع تحكم إداري دقيق في صلاحيات المستخدمين وسجلات التدقيق ونظام تراخيص منظم.
             </p>
             <ul class="module-list">
               <li><strong>بصمة سلامة الملفات:</strong> تحقق تلقائي عبر HMAC-SHA256 ينبّه فوراً عند أي تعديل غير مصرح به خارج التطبيق.</li>
-              <li><strong>توزيع صلاحيات دقيق:</strong> تحكم منفصل في إدخال القيود، التعديل، التقارير المالية، وأسعار الصرف لكل مستخدم.</li>
+              <li><strong>صلاحيات إدارية دقيقة (RBAC):</strong> تحكم منفصل لكل مستخدم في القيود، التقارير، أسعار الصرف، وإدارة الفترات المغلقة والفترات الخاصة (0 و13) عبر الويب وسطح المكتب وأكسس.</li>
               <li><strong>انتقال سلس من التجريبية للكاملة:</strong> كل البيانات والقيود التي تجربها تبقى محفوظة كما هي فور تفعيل الترخيص الكامل.</li>
             </ul>
           </div>
@@ -1409,7 +1497,7 @@
             <div class="spec-rows">
               <div class="spec-row"><span>موقع قواعد البيانات</span><strong>محلي 100% لدى المنشأة</strong></div>
               <div class="spec-row"><span>التوقيع التشفيري</span><strong>HMAC-SHA256</strong></div>
-              <div class="spec-row"><span>العمل بدون إنترنت</span><strong>مدعوم مع فترة سماح مرنة</strong></div>
+              <div class="spec-row"><span>حوكمة الفترات والصلاحيات</span><strong>قفل فترات + سجل تدقيق + RBAC مستقل</strong></div>
               <div class="spec-row"><span>تحديثات Windows</span><strong>تلقائية عبر الإنترنت</strong></div>
             </div>
           </div>
@@ -1486,7 +1574,27 @@
               <span class="faq-icon" aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
-              نعم، يدعم ربط عدة أجهزة على مجلد مشترك واحد داخل الشبكة الداخلية (LAN) مع مزامنة فورية للعمليات وتوزيع صلاحيات منفصلة لكل مستخدم وحفظ سجل تدقيق باسم من قام بكل عملية.
+              نعم، يدعم ربط عدة أجهزة على مجلد مشترك واحد داخل الشبكة الداخلية (LAN) مع مزامنة فورية للعمليات وتوزيع صلاحيات منفصلة لكل مستخدم — بما في ذلك صلاحيات الفترات المغلقة والفترات الخاصة (0 و13) — وحفظ سجل تدقيق باسم من قام بكل عملية.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>كيف تعمل الفترات المغلقة والفترة 0 والفترة 13 داخل نظام حسابي؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              يتيح النظام قفل أي شهر أو ربع سنة أو نطاق تاريخ مخصص لمنع التعديل أو الحذف مع سجل تدقيق كامل، وتخصيص الفترة 0 لقيود الأرصدة الافتتاحية المتوازنة دون تضخيم حركات العام الجاري، وتخصيص الفترة 13 لقيود التسويات الجردية والإقفال السنوي الآلي على أي حساب فرعي ورقي بدءاً من تصنيف (32 — الأرباح والخسائر)، مع إمكانية عرض التقارير قبل الإقفال أو بالتسويات أو بعد الإقفال.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>ما هي تفاصيل النسخة الاحتياطية المتوافقة مع إكسيل ومايكروسوفت أكسس؟</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              يُنشئ النظام نسخة احتياطية منظمة في Excel تضم 31 جدولاً علائقياً بالإضافة إلى ورقة الفهرس (table_guide) — بإجمالي 32 ورقة عمل — ومتوافقة تماماً مع قاعدة بيانات Microsoft Access التي تشمل 31 جدولاً علائقياً و40 نموذجاً جاهزاً و21 تقريراً للطباعة وPDF، مع دعم كامل للفترات المغلقة والفترة 0 والفترة 13 وصلاحيات المستخدمين.
             </div>
           </div>
         </div>
@@ -1593,7 +1701,7 @@
 
         <div class="footer-meta">
           <span>© <span id="yearNow">2026</span> 2N Technology Systems. جميع الحقوق محفوظة.</span>
-          <span dir="ltr" class="mono-num">7esabi Accounting System v1.0.12</span>
+          <span dir="ltr" class="mono-num">7esabi Accounting System v1.0.14</span>
         </div>
       </div>
     </div>
